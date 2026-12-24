@@ -27,7 +27,7 @@ Answers are generated only from uploaded content with the help of local FAISS ve
 1. Go to backend folder:
    ```bash
    
-Activate virtual enve
+Activate virtual env
 :Bash.\venv\Scripts\activate   # Windows
 
 Install packages:
